@@ -125,3 +125,5 @@ e são servidos por signed URL de 1 hora.
 - Troca de perfil no topo preservada para demonstração comercial
 - Todas as áreas continuam clicáveis
 - Fallback mockado preservado para apresentação sem backend
+
+Deploy inicial
